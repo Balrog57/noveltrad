@@ -54,8 +54,8 @@ services:
 x-casaos:
   author: self
   category: Books
-  hostname: 192.0.2.10
-  icon: http://192.0.2.10:8501/static/noveltrad-logo.svg
+  hostname: ""
+  icon: https://raw.githubusercontent.com/Balrog57/noveltrad/main/src/web/static/noveltrad-logo.svg
   index: /
   is_uncontrolled: false
   main: app
