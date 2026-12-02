@@ -1047,6 +1047,7 @@ export const FileUpload = {
                 const removeBtn = document.createElement('button');
                 removeBtn.className = 'file-remove-btn';
                 removeBtn.title = t('translation:remove_file_title');
+                removeBtn.setAttribute('aria-label', removeBtn.title);
                 removeBtn.innerHTML = '<span class="material-symbols-outlined">close</span>';
                 removeBtn.onclick = (e) => {
                     e.stopPropagation();
